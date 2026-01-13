@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>精选女装 · 欢迎咨询</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      background: #fff;
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin: 20px 0 30px;
+    }
+    h1 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #e74c3c; /* 可改为你喜欢的主色 */
+      margin-bottom: 8px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 80px;
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+    .gallery img:hover {
+      transform: translateY(-4px);
+    }
+    .contact-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 12px 0;
+      text-align: center;
+      border-top: 1px solid #eee;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #e74c3c;
+      backdrop-filter: blur(4px);
+      z-index: 100;
+    }
+    .contact-bar::before {
+      content: "💬 ";
+    }
+    @media (max-width: 600px) {
+      .gallery {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      h1 { font-size: 1.5rem; }
+      .contact-bar { font-size: 1rem; padding: 10px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>精选女装 · 欢迎咨询</h1>
+    <p>每日更新 | 支持定制</p>
+  </header>
+
+  <div class="gallery">
+    <!-- 替换为你的图片文件名 -->
+    <img src="1.jpg" alt="女装1">
+    <img src="2.jpg" alt="女装2">
+    <img src="3.jpg" alt="女装3">
+    <img src="4.jpg" alt="女装4">
+    <img src="5.jpg" alt="女装5">
+    <img src="6.jpg" alt="女装6">
+    <img src="7.jpg" alt="女装7">
+    <img src="8.jpg" alt="女装8">
+    <img src="9.jpg" alt="女装9">
+    <!-- 继续添加到 15.jpg -->
+  </div>
+
+  <div class="contact-bar">
+    喜欢加V：Moon_voc
+  </div>
+</body>
+</html>
